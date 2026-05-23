@@ -1,0 +1,516 @@
+/*
+Descripción:
+Hoja de estilos principal.
+
+Responsabilidad:
+- Definir colores.
+- Definir tipografías.
+- Diseñar navbar.
+- Diseñar hero.
+- Diseñar tarjetas.
+- Diseñar modales.
+- Diseñar versión responsive.
+
+Controla toda la apariencia visual del proyecto.
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+
+  background: #0f0f0f;
+  color: #f5f5f5;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.section-title {
+
+  font-family: 'Cinzel', serif;
+}
+
+
+
+.navbar {
+  background: #1c1c1c;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid #9b1c1c;
+}
+
+/*BUSQUEDA */
+
+.filters {
+
+  padding: 0;
+}
+
+.filters input {
+
+  width: 320px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  background: #1a1a1a;
+  color: white;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.filters input:focus {
+
+  outline: none;
+  border-color: #c0392b;
+  box-shadow:
+    0 0 12px rgba(192,57,43,0.5);
+}
+
+
+
+/* CONTENEDORES */
+
+.card-container,
+.titan-container {
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+.card,
+.titan-card {
+
+  background:
+    linear-gradient(
+      145deg,
+      #1a1a1a,
+      #111
+    );
+
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s;
+  border:
+    1px solid rgba(255,255,255,0.08);
+}
+
+.card:hover,
+.titan-card:hover {
+
+  transform:translateY(-10px);
+  box-shadow:
+    0 0 25px rgba(192,57,43,0.5);
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.card h2 {
+  margin: 15px 0;
+}
+
+.card button {
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+.detail {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+}
+
+.detail img {
+  width: 350px;
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+
+/*TITANES*/
+
+.titans-section {
+  padding: 60px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 50px;
+  color: crimson;
+}
+
+.titan-container {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.titan-card {
+  background: #181818;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s;
+  border: 2px solid #2b2b2b;
+}
+
+.titan-card:hover {
+  transform: scale(1.03);
+  box-shadow:
+    0 0 20px crimson,
+    0 0 40px rgba(220, 20, 60, 0.4);
+}
+
+.titan-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.titan-info {
+  padding: 20px;
+}
+
+.titan-info h2 {
+  margin-bottom: 20px;
+  color: #ff4d4d;
+}
+
+.titan-info p {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+
+/*MODALES*/
+
+.modal-overlay {
+
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.modal-content {
+
+  width: 100%;
+  max-width: 1100px;
+  background:
+    linear-gradient(
+      145deg,
+      #1a1a1a,
+      #111
+    );
+
+  border-radius: 25px;
+  overflow: hidden;
+  position: relative;
+  border:
+    1px solid rgba(255,255,255,0.08);
+  box-shadow:
+    0 0 40px rgba(0,0,0,0.7);
+}
+
+.modal-layout {
+
+  display: flex;
+  min-height: 650px;
+}
+
+.modal-image {
+
+  flex: 1;
+}
+
+.modal-image img {
+
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.modal-info {
+
+  flex: 1;
+  padding: 50px;
+  overflow-y: auto;
+}
+
+.modal-info h1 {
+
+  font-size: 3rem;
+  margin-bottom: 30px;
+  color: #e0b84f;
+}
+
+.modal-info p {
+
+  margin-bottom: 18px;
+  line-height: 1.8;
+  color: #ddd;
+  font-size: 1.05rem;
+}
+
+.close-btn {
+
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  background: #c0392b;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  z-index: 20;
+  transition: 0.3s;
+}
+
+.close-btn:hover {
+
+  transform: scale(1.1);
+  background: #e74c3c;
+}
+
+
+
+/* BARRA DE NAVEGACION */
+
+#characters,
+#titans {
+
+  scroll-margin-top: 120px;
+}
+
+.navbar {
+
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(0,0,0,0.75);
+  backdrop-filter: blur(10px);
+  border-bottom:
+    1px solid rgba(255,255,255,0.08);
+}
+
+.nav-left {
+
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-logo img {
+
+  width: 100px;
+}
+
+.nav-links {
+
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links li {
+
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+  color: white;
+}
+
+.nav-links li:hover {
+
+  color: #c0392b;
+  text-shadow:0 0 10px #c0392b;
+}
+
+
+/*HERO*/
+
+.hero {
+
+  height: 100vh;
+  background-image:
+    url('https://images6.alphacoders.com/606/606263.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-overlay {
+
+  width: 100%;
+  height: 100%;
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.7),
+      rgba(0,0,0,0.85)
+    );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+
+  max-width: 900px;
+  padding: 20px;
+}
+
+.hero-logo {
+
+  width: 450px;
+  max-width: 90%;
+  margin-bottom: 30px;
+}
+
+.hero-content h1 {
+
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #e0b84f;
+}
+
+.hero-content p {
+
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  color: #ddd;
+}
+
+.hero-content button {
+
+  padding: 15px 35px;
+  border: none;
+  border-radius: 10px;
+  background: #c0392b;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-content button:hover {
+
+  transform: scale(1.05);
+  background: #e74c3c;
+  box-shadow:
+    0 0 20px #c0392b;
+}
+
+button {
+
+  font-family:
+    'Montserrat',
+    sans-serif;
+}
+
+@media(max-width: 768px) {
+
+  .hero-content h1 {
+
+    font-size: 2.5rem;
+  }
+
+  .navbar {
+
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .detail {
+
+    flex-direction: column;
+  }
+
+  .modal-content {
+
+    width: 95%;
+  }
+}
+
+.nav-links a {
+
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+
+  color: #c0392b;
+}
+
+.active-link {
+
+  color: #c0392b;
+  text-shadow:
+    0 0 10px #c0392b;
+}
+
+.modal-content h1 {
+
+  margin-bottom: 20px;
+  color: #e0b84f;
+}
+
+.modal-content p {
+
+  margin-bottom: 15px;
+  line-height: 1.7;
+  color: #ddd;
+}
